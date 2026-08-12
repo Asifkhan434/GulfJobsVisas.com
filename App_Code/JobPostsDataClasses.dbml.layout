@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 11, 8.5" name="JobPostsDataClasses">
+  <DataContextMoniker Name="/JobPostsDataClassesDataContext" />
+  <nestedChildShapes>
+    <classShape Id="e39faee9-ed0b-4df8-8f78-0d9095f9215a" isExpanded="false" absoluteBounds="0.5, 0.5, 2, 0.45">
+      <DataClassMoniker Name="/JobPostsDataClassesDataContext/Job" />
+      <nestedChildShapes>
+        <elementListCompartment Id="62b31bfa-617b-43e4-80c8-a9ecd4cc2c58" absoluteBounds="0.51500000000000012, 0.96, 1.9700000000000002, 5.249226888020833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="abd955b0-ad2f-4b0f-a2d9-5f1e3ac08b61" isExpanded="false" absoluteBounds="0.5, 1.25, 2, 0.45">
+      <DataClassMoniker Name="/JobPostsDataClassesDataContext/Category" />
+      <nestedChildShapes>
+        <elementListCompartment Id="d9549d3f-69c5-4a30-b36f-712dd23fea2e" absoluteBounds="0.51500000000000012, 1.71, 1.9700000000000002, 1.9801025390625" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="3ce024f9-1874-403b-9a33-6737ee95889d" isExpanded="false" absoluteBounds="0.5, 2.125, 2, 0.45">
+      <DataClassMoniker Name="/JobPostsDataClassesDataContext/SubscribeR" />
+      <nestedChildShapes>
+        <elementListCompartment Id="8ffa7d9e-b51a-42a1-9dd1-1e5d02b32a97" absoluteBounds="0.51500000000000012, 2.585, 1.9700000000000002, 2.1724039713541665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="94f1777d-4f27-43f5-aa72-f0044609e9e6" isExpanded="false" absoluteBounds="0.5, 2.875, 2, 0.45">
+      <DataClassMoniker Name="/JobPostsDataClassesDataContext/Applied_Student" />
+      <nestedChildShapes>
+        <elementListCompartment Id="e2d06bdb-5d20-45ca-b0e1-5cb5e7bea94e" absoluteBounds="0.51500000000000012, 3.335, 1.9700000000000002, 5.4415283203125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>

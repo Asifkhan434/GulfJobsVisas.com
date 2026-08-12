@@ -1,0 +1,339 @@
+<%@ Master Language="C#" AutoEventWireup="true" EnableViewState="false" CodeFile="gulfjobsvisas.master.cs" Inherits="gulfjobsvisas" %>
+
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en">
+<head runat="server">
+    <title>Jobs Found in Gulf Countries - 2026-2027 | gulfjobsvisas.com</title>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Bootstrap Min CSS -->
+    <link rel="stylesheet" href="/assets/css/bootstrap.min.css" />
+    <!-- Owl Theme Default Min CSS -->
+    <link rel="stylesheet" href="/assets/css/owl.theme.default.min.css" />
+    <!-- Owl Carousel Min CSS -->
+    <link rel="stylesheet" href="/assets/css/owl.carousel.min.css" />
+    <!-- Animate Min CSS -->
+    <link rel="stylesheet" href="/assets/css/animate.min.css" />
+    <!-- Boxicons Min CSS -->
+    <link rel="stylesheet" href="/assets/css/boxicons.min.css" />
+    <!-- Meanmenu Min CSS -->
+    <link rel="stylesheet" href="/assets/css/meanmenu.min.css" />
+    <!-- Nice Select Min CSS
+		<link rel="stylesheet" href="/assets/css/nice-select.min.css"> -->
+    <!-- Odometer Min CSS-->
+    <link rel="stylesheet" href="/assets/css/odometer.min.css" />
+    <!-- Date Picker CSS
+		<link rel="stylesheet" href="/assets/css/date-picker.min.css">-->
+    <!-- Responsive CSS -->
+    <link rel="stylesheet" href="/assets/css/responsive.css" />
+    <!-- Style CSS -->
+    <link rel="stylesheet" href="/assets/css/style.css" />
+    <link rel="stylesheet" href="/assets/css/theme.css" />
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/assets/images/favicon.png" />
+    <asp:Literal ID="EasyAdsHeadScriptsLiteral" runat="server" />
+
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-P5ER4YZMKG"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-P5ER4YZMKG');
+    </script>
+    <!-- TikTok Pixel Code Start -->
+<script>
+    !function (w, d, t) {
+        w.TiktokAnalyticsObject = t; var ttq = w[t] = w[t] || []; ttq.methods = ["page", "track", "identify", "instances", "debug", "on", "off", "once", "ready", "alias", "group", "enableCookie", "disableCookie", "holdConsent", "revokeConsent", "grantConsent"], ttq.setAndDefer = function (t, e) { t[e] = function () { t.push([e].concat(Array.prototype.slice.call(arguments, 0))) } }; for (var i = 0; i < ttq.methods.length; i++)ttq.setAndDefer(ttq, ttq.methods[i]); ttq.instance = function (t) {
+            for (
+                var e = ttq._i[t] || [], n = 0; n < ttq.methods.length; n++)ttq.setAndDefer(e, ttq.methods[n]); return e
+        }, ttq.load = function (e, n) {
+            var r = "https://analytics.tiktok.com/i18n/pixel/events.js", o = n && n.partner; ttq._i = ttq._i || {}, ttq._i[e] = [], ttq._i[e]._u = r, ttq._t = ttq._t || {}, ttq._t[e] = +new Date, ttq._o = ttq._o || {}, ttq._o[e] = n || {}; n = document.createElement("script")
+                ; n.type = "text/javascript", n.async = !0, n.src = r + "?sdkid=" + e + "&lib=" + t; e = document.getElementsByTagName("script")[0]; e.parentNode.insertBefore(n, e)
+        };
+
+
+        ttq.load('D5J1QF3C77U3DS9AU9T0');
+        ttq.page();
+    }(window, document, 'ttq');
+</script>
+<!-- TikTok Pixel Code End -->
+</head>
+<body id="bg" runat="server">
+    <form id="form1" runat="server">
+        <asp:Literal ID="EasyAdsBodyScriptsLiteral" runat="server" />
+        <header class="header-area">
+            <!-- Start Navbar Area -->
+            <div class="navbar-area">
+                <div class="mobile-nav">
+                    <div class="container tw-header-shell">
+                        <div class="mobile-menu">
+                            <div class="logo">
+                                <a href="/">
+                                    <%--  <img src="assets/images/logo.png" alt="logo" />--%>
+                                    <img src="/assets/images/gulf-jobs-visas-logo.png" class="logo" alt="Gulf Jobs Visas" />
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="desktop-nav">
+                    <div class="container tw-header-shell">
+                        <nav class="navbar navbar-expand-md navbar-light tw-header-nav">
+                            <a class="navbar-brand" href="/">
+                                <img src="/assets/images/gulf-jobs-visas-logo.png" alt="Gulf Jobs Visas" />
+                            </a>
+
+                            <div class="navbar-collapse mean-menu header-menu-collapse">
+                                <ul class="navbar-nav header-menu-list tw-header-menu-list">
+                                    <li class="nav-item">
+                                        <a href="/" class="nav-link" title="Jobs Found in Gulf Countries - 2019-2020 | gulfjobsvisas.com">Home 
+                                        </a>
+                                    </li>
+
+                                    <li class="nav-item">
+                                        <a href="javascript:void(0);" class="nav-link">Jobs by Country
+                                            <i class="bx bx-chevron-down"></i>
+                                        </a>
+                                        <ul class="dropdown-menu">
+                                            <asp:Repeater ID="rtpcites" runat="server">
+                                                <ItemTemplate>
+
+                                                    <li id="somevalei" runat="server" class="nav-item">
+                                                        <a href="<%# Eval("Slug")  %>" title="<%# Eval("name") %>">
+                                                            <img src="https://gulfjobsvisas.com/image/countries/20X20/<%# Eval("ICON_IMAGE") %>" alt="Jobs in <%# Eval("name") %>">
+                                                            <span>
+                                                                <%# Eval("name") %>
+                                                            </span>
+                                                        </a>
+                                                    </li>
+                                                </ItemTemplate>
+                                            </asp:Repeater>
+                                        </ul>
+                                    </li>
+
+                                    <li class="nav-item">
+                                        <a href="javascript:void(0);" class="nav-link">Jobs by Category 
+                                            <i class="bx bx-chevron-down"></i>
+                                        </a>
+                                        <ul class="dropdown-menu">
+                                            <asp:Repeater ID="rtpcategories1" runat="server">
+                                                <ItemTemplate>
+
+                                                    <li class="nav-item" runat="server" visible="<%# FirstMenu((((RepeaterItem)Container).ItemIndex+1)) %>">
+                                                        <a href="<%# Eval("SlugUrl")  %>" title="<%# Eval("CategoryTitle") %>"><%# Eval("CategoryTitle") %> </a>
+                                                    </li>
+                                                </ItemTemplate>
+                                            </asp:Repeater>
+                                        </ul>
+                                    </li>
+
+                                    <li class="nav-item">
+                                        <a href="/about-us" class="nav-link">About Us 
+                                        </a>
+
+                                    </li>
+                                    <li class="nav-item">
+                                        <a href="/contact-us" class="nav-link">Contact Us 
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+        </asp:ContentPlaceHolder>
+        <section class="subscribe-area subscribe-area-about-page">
+            <div class="container-bg">
+                <div class="subscribe-bg">
+                    <div class="row align-items-center">
+                        <div class="col-lg-12">
+                            <div class="subscribe-content">
+                                <p style="font-size: 1.9rem">Find Your Next Great Job Opportunity!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <footer class="footer-area tw-footer">
+            <div class="tw-footer-shell">
+                <div class="tw-footer-grid">
+
+                    <div class="tw-footer-column tw-footer-brand-column">
+                        <div class="widget border-0 footer-brand-column">
+                            <a class="footer-logo" href="/">
+                                <img src="/assets/images/gulf-jobs-visas-logo.png" alt="Gulf Jobs Visas" width="240" height="50" />
+                            </a>
+                            <p class="footer-description">Fresh Gulf job listings, visa opportunities, and career resources for international job seekers.</p>
+                            <h5 class="tw-footer-heading">Helpful Links</h5>
+                            <ul class="import-link tw-footer-links">
+                                <li><a href="/about-us">About Us</a> </li>
+                                <li><a href="/disclaimer" title="Disclaimer">Disclaimer</a> </li>
+                                <li><a href="/term-and-condition" title="Terms and Conditions">Terms and Conditions</a> </li>
+                                <li><a href="/privacy-policy" title="Privacy Policy">Privacy Policy</a> </li>
+                                <li><a href="/contact-us" title="Contact Us">Contact Us</a></li>
+                            </ul>
+
+                        </div>
+                    </div>
+
+                    <div class="tw-footer-column">
+                        <h5 class="tw-footer-heading">Popular Countries</h5>
+                        <ul class="import-link tw-footer-links">
+                            <asp:Repeater ID="_footerrtpcountries" runat="server">
+                                <ItemTemplate>
+                                    <li runat="server" visible="<%# FirstMenu((((RepeaterItem)Container).ItemIndex+1)) %>">
+                                        <a href="<%# Eval("Slug")  %>" title="<%# Eval("name") %>"><%# Eval("name") %> </a>
+                                    </li>
+                                </ItemTemplate>
+                            </asp:Repeater>
+                        </ul>
+                    </div>
+
+                    <div class="tw-footer-column">
+                        <h5 class="tw-footer-heading">Popular Categories</h5>
+                        <ul class="import-link tw-footer-links">
+                            <asp:Repeater ID="_footerCategories" runat="server">
+                                <ItemTemplate>
+                                    <%-- runat="server" visible="<%# SecondMenu((((RepeaterItem)Container).ItemIndex+1)) %>"--%>
+                                    <li runat="server" visible="<%# FirstMenu((((RepeaterItem)Container).ItemIndex+1)) %>">
+                                        <a href="<%# Eval("SlugUrl")  %>" title="<%# Eval("CategoryTitle") %>"><%# Eval("CategoryTitle") %> </a></li>
+                                </ItemTemplate>
+                            </asp:Repeater>
+                        </ul>
+                    </div>
+
+                    <div class="tw-footer-column">
+                        <h5 class="tw-footer-heading">More Categories</h5>
+                        <ul class="import-link tw-footer-links">
+                            <asp:Repeater ID="_footerCategories2" runat="server">
+                                <ItemTemplate>
+                                    <li runat="server" visible="<%# SecondMenu((((RepeaterItem)Container).ItemIndex+1)) %>">
+                                        <a href="<%# Eval("SlugUrl")  %>" title="<%# Eval("CategoryTitle") %>"><%# Eval("CategoryTitle") %> </a>
+
+                                    </li>
+                                </ItemTemplate>
+                            </asp:Repeater>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="copy-right-area">
+                <div class="container-bg tw-footer-bottom-shell">
+                    <p class="tw-footer-bottom">
+                        <span>&copy; Copyright by <a href="/">gulfjobsvisas.com</a>. All rights reserved.</span>
+                        <span class="footer-bottom-links">
+                            <a href="/sitemap.xml">Sitemap</a>
+                        </span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="copy-right-area">
+                <%--<div class="container">
+				<p>
+					© 2020 Jubi Is Proudly Created By
+					<a href="https://envytheme.com/" target="_blank">EnvyTheme</a>
+				</p>
+			</div>--%>
+            </div>
+        </footer>
+
+        <asp:ContentPlaceHolder ID="foot" runat="server">
+        </asp:ContentPlaceHolder>
+        <asp:Literal ID="EasyAdsFooterScriptsLiteral" runat="server" />
+
+
+        <!-- Jquery Min JS -->
+        <script src="/assets/js/jquery.min.js"></script>
+        <!-- Popper Min JS -->
+        <script src="/assets/js/popper.min.js"></script>
+        <!-- Bootstrap Min JS -->
+        <script src="/assets/js/bootstrap.min.js"></script>
+        <!-- Meanmenu Min JS -->
+        <script src="/assets/js/meanmenu.min.js"></script>
+        <!-- Wow Min JS -->
+        <script src="/assets/js/wow.min.js"></script>
+        <!-- Owl Carousel Min JS -->
+        <script src="/assets/js/owl.carousel.min.js"></script>
+        <!-- Nice Select Min JS -->
+        <script src="/assets/js/nice-select.min.js"></script>
+        <!-- Magnific Popup Min JS
+		<script src="/assets/js/magnific-popup.min.js"></script> -->
+        <!-- Mixitup JS -->
+        <script src="/assets/js/jquery.mixitup.min.js"></script>
+        <!-- Appear Min JS -->
+        <script src="/assets/js/appear.min.js"></script>
+        <!-- Odometer Min JS -->
+        <script src="/assets/js/odometer.min.js"></script>
+        <!-- Range Slider Min JS 
+		<script src="/assets/js/range-slider.min.js"></script>-->
+        <!-- Datepicker Min JS
+		<script src="/assets/js/bootstrap-datepicker.min.js"></script> -->
+        <!-- Form Validator Min JS
+		<script src="/assets/js/form-validator.min.js"></script> -->
+        <!-- Contact JS -->
+        <script src="/assets/js/contact-form-script.js"></script>
+        <!-- Ajaxchimp Min JS -->
+        <script src="/assets/js/ajaxchimp.min.js"></script>
+        <!-- Custom JS -->
+        <script src="/assets/js/custom.js"></script>
+
+
+        <!-- Global site tag (gtag.js) - Google Analytics -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=UA-183759251-1"></script>
+        <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag() { dataLayer.push(arguments); }
+            gtag('js', new Date());
+
+            gtag('config', 'UA-183759251-1');
+        </script>
+
+
+        <!-- Facebook Pixel Code -->
+        <script>
+            !function (f, b, e, v, n, t, s) {
+                if (f.fbq) return; n = f.fbq = function () {
+                    n.callMethod ?
+                        n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+                };
+                if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+                n.queue = []; t = b.createElement(e); t.async = !0;
+                t.src = v; s = b.getElementsByTagName(e)[0];
+                s.parentNode.insertBefore(t, s)
+            }(window, document, 'script',
+                'https://connect.facebook.net/en_US/fbevents.js');
+            fbq('init', '686756991958950');
+            fbq('track', 'PageView');
+        </script>
+        <noscript>
+            <img height="1" width="1" style="display: none"
+                src="https://www.facebook.com/tr?id=686756991958950&ev=PageView&noscript=1" />
+        </noscript>
+        <!-- End Facebook Pixel Code -->
+
+        <!-- Global site tag (gtag.js) - Google Analytics -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=UA-183759251-1"></script>
+        <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag() { dataLayer.push(arguments); }
+            gtag('js', new Date());
+
+            gtag('config', 'UA-183759251-1');
+        </script>
+
+
+    </form>
+</body>
+</html>

@@ -1,0 +1,315 @@
+﻿<?xml version="1.0" encoding="utf-8"?><Database Name="Db_GulfJobs" Class="JobPostsDataClassesDataContext" xmlns="http://schemas.microsoft.com/linqtosql/dbml/2007">
+  <Connection Mode="WebSettings" ConnectionString="Data Source=184.168.194.53;Initial Catalog=Db_GulfJobs;User ID=User_GulfJobs" SettingsObjectName="System.Configuration.ConfigurationManager.ConnectionStrings" SettingsPropertyName="RJ_CS" Provider="System.Data.SqlClient" />
+  <Table Name="dbo.Jobs" Member="Jobs">
+    <Type Name="Job">
+      <Column Name="JobId" Type="System.Int64" DbType="BigInt NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="UserId" Type="System.Int64" DbType="BigInt" CanBeNull="true" />
+      <Column Name="SearchedEngineID" Type="System.String" DbType="VarChar(8)" IsDbGenerated="true" CanBeNull="true" UpdateCheck="Never" />
+      <Column Name="Title" Type="System.String" DbType="VarChar(255)" CanBeNull="true" />
+      <Column Name="PostInUrdu" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="SlugUrl" Type="System.String" DbType="VarChar(250)" CanBeNull="true" />
+      <Column Name="MetaData" Type="System.String" DbType="VarChar(250)" CanBeNull="true" />
+      <Column Name="MetaDescription" Type="System.String" DbType="VarChar(MAX)" CanBeNull="true" />
+      <Column Name="Role" Type="System.String" DbType="VarChar(255)" CanBeNull="true" />
+      <Column Name="Vacancies" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="CreatedOn" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="PostedOn" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="Experience" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="Education" Type="System.String" DbType="VarChar(255)" CanBeNull="true" />
+      <Column Name="MinSalary" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="MaxSalary" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="Currency" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="Description" Type="System.String" DbType="VarChar(MAX)" CanBeNull="true" />
+      <Column Name="CareerLevel" Type="System.String" DbType="VarChar(255)" CanBeNull="true" />
+      <Column Name="JobType" Type="System.String" DbType="VarChar(100)" CanBeNull="true" />
+      <Column Name="RequiredLink" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="ImageFiles" Type="System.Data.Linq.Binary" DbType="VarBinary(MAX)" CanBeNull="true" UpdateCheck="Never" />
+      <Column Name="DeadlineToApply" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="CompanyId" Type="System.Int64" DbType="BigInt" CanBeNull="true" />
+      <Column Name="NewsPapers" Type="System.String" DbType="VarChar(100)" CanBeNull="true" />
+      <Column Name="Approved" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Categories" Member="Categories">
+    <Type Name="Category">
+      <Column Name="CategoryId" Type="System.Int64" DbType="BigInt NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="CategoryTitle" Type="System.String" DbType="VarChar(MAX)" CanBeNull="true" />
+      <Column Name="SlugUrl" Type="System.String" DbType="VarChar(MAX)" CanBeNull="true" />
+      <Column Name="DecriptionTag" Type="System.String" DbType="VarChar(MAX)" CanBeNull="true" />
+      <Column Name="KeyWords" Type="System.String" DbType="VarChar(MAX)" CanBeNull="true" />
+      <Column Name="PlanId" Type="System.Int64" DbType="BigInt" CanBeNull="true" />
+      <Column Name="Order_Index" Type="System.Int64" DbType="BigInt" CanBeNull="true" />
+      <Column Name="CreatedOn" Type="System.DateTime" DbType="DateTime NOT NULL" IsDbGenerated="true" CanBeNull="false" UpdateCheck="Never" />
+      <Column Name="FontAwsome" Type="System.String" DbType="VarChar(255)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.SubscribeR" Member="SubscribeRs">
+    <Type Name="SubscribeR">
+      <Column Name="ID" Type="System.Int64" DbType="BigInt NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="Name" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="Email" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="Cellno" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="Mesages" Type="System.String" DbType="VarChar(MAX)" CanBeNull="true" />
+      <Column Name="TargetedJobs" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="City" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="Address" Type="System.String" DbType="VarChar(250)" CanBeNull="true" />
+      <Column Name="Experience" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="Education" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Applied_Students" Member="Applied_Students">
+    <Type Name="Applied_Student">
+      <Column Name="ID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="Title" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="FirstName" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="LastName" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="DateOfBrith" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="DateOfPlace" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="EmailAddress" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="CellNumber" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="PossportCNIC" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="Address" Type="System.String" DbType="VarChar(200)" CanBeNull="true" />
+      <Column Name="LastDegree" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="PercentageLastDegree" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="IELTS" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="StudentOf" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="Password" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="Willyouapplyfor" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="Haveyoutraveled" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="Areyoudrugaddicted" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="Haveyoueverbeeninvolved" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="Haveyouanyworkexperience" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="Canyouaffordyourextraexpenses" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="Whatisthemonthlyin" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="WhatisthesourceofIncome" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="AboutYou" Type="System.String" DbType="VarChar(MAX)" CanBeNull="true" />
+      <Column Name="Photo" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="ApplyForCountry" Type="System.String" DbType="VarChar(150)" CanBeNull="true" />
+      <Column Name="ApplyForVisas" Type="System.String" DbType="VarChar(150)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Function Name="dbo.SP_SEARCHED_POSTS" Method="SP_SEARCHED_POSTS">
+    <Parameter Name="Slug" Parameter="slug" Type="System.String" DbType="VarChar(250)" />
+    <Parameter Name="Location" Parameter="location" Type="System.String" DbType="VarChar(250)" />
+    <ElementType Name="SP_SEARCHED_POSTSResult">
+      <Column Name="Title" Type="System.String" DbType="VarChar(255)" CanBeNull="true" />
+      <Column Name="SearchedEngineID" Type="System.String" DbType="VarChar(8)" CanBeNull="true" />
+      <Column Name="SlugUrl" Type="System.String" DbType="VarChar(250)" CanBeNull="true" />
+      <Column Name="Role" Type="System.String" DbType="VarChar(255)" CanBeNull="true" />
+      <Column Name="PostInUrdu" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="NewsPapers" Type="System.String" DbType="VarChar(150)" CanBeNull="true" />
+      <Column Name="CreatedOn" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="PostedOn" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="DeadlineToApply" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="Education" Type="System.String" DbType="VarChar(255)" CanBeNull="true" />
+      <Column Name="MinSalary" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="MaxSalary" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="Vacancies" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="CareerLevel" Type="System.String" DbType="VarChar(255)" CanBeNull="true" />
+      <Column Name="JobType" Type="System.String" DbType="VarChar(100)" CanBeNull="true" />
+      <Column Name="Currency" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="Categories" Type="System.String" DbType="VarChar(8000)" CanBeNull="true" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.SP_Post_Resources" Method="SP_Post_Resources">
+    <ElementType Name="SP_Post_ResourcesResult">
+      <Column Name="Title" Type="System.String" DbType="VarChar(150)" CanBeNull="true" />
+      <Column Name="SlugUrl" Type="System.String" DbType="VarChar(150)" CanBeNull="true" />
+      <Column Name="BackGround" Type="System.String" DbType="VarChar(255)" CanBeNull="true" />
+      <Column Name="Order_Index" Type="System.Int64" DbType="BigInt" CanBeNull="true" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.Sp_JobsCities" Method="Sp_JobsCities">
+    <ElementType Name="Sp_JobsCitiesResult">
+      <Column Name="LocationTitle" Type="System.String" DbType="VarChar(255)" CanBeNull="true" />
+      <Column Name="Slug" Type="System.String" DbType="VarChar(255)" CanBeNull="true" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.Sp_JobsCategories" Method="Sp_JobsCategories">
+    <ElementType Name="Sp_JobsCategoriesResult">
+      <Column Name="CategoryTitle" Type="System.String" DbType="VarChar(MAX)" CanBeNull="true" />
+      <Column Name="SlugUrl" Type="System.String" DbType="VarChar(MAX)" CanBeNull="true" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.SP_TOP_POSTS" Method="SP_TOP_POSTS">
+    <ElementType Name="SP_TOP_POSTSResult">
+      <Column Name="Title" Type="System.String" DbType="VarChar(255)" CanBeNull="true" />
+      <Column Name="SearchedEngineID" Type="System.String" DbType="VarChar(8)" CanBeNull="true" />
+      <Column Name="SlugUrl" Type="System.String" DbType="VarChar(250)" CanBeNull="true" />
+      <Column Name="Role" Type="System.String" DbType="VarChar(255)" CanBeNull="true" />
+      <Column Name="PostInUrdu" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="NewsPapers" Type="System.String" DbType="VarChar(150)" CanBeNull="true" />
+      <Column Name="CreatedOn" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="PostedOn" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="PostedBefore" Type="System.String" DbType="VarChar(1) NOT NULL" CanBeNull="false" />
+      <Column Name="DeadlineToApply" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="Education" Type="System.String" DbType="VarChar(255)" CanBeNull="true" />
+      <Column Name="MinSalary" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="MaxSalary" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="Vacancies" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="CareerLevel" Type="System.String" DbType="VarChar(255)" CanBeNull="true" />
+      <Column Name="JobType" Type="System.String" DbType="VarChar(100)" CanBeNull="true" />
+      <Column Name="Currency" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="Categories" Type="System.String" DbType="VarChar(1) NOT NULL" CanBeNull="false" />
+      <Column Name="CountryFlag" Type="System.String" DbType="VarChar(1) NOT NULL" CanBeNull="false" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.SP_COUNT_JOBS" Method="SP_COUNT_JOBS">
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.SP_ALL_SEARCHED_POSTS" Method="SP_ALL_SEARCHED_POSTS">
+    <Parameter Name="Slug" Parameter="slug" Type="System.String" DbType="VarChar(250)" />
+    <ElementType Name="SP_ALL_SEARCHED_POSTSResult">
+      <Column Name="Title" Type="System.String" DbType="VarChar(255)" CanBeNull="true" />
+      <Column Name="SearchedEngineID" Type="System.String" DbType="VarChar(8)" CanBeNull="true" />
+      <Column Name="SlugUrl" Type="System.String" DbType="VarChar(250)" CanBeNull="true" />
+      <Column Name="Role" Type="System.String" DbType="VarChar(255)" CanBeNull="true" />
+      <Column Name="PostInUrdu" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="NewsPapers" Type="System.String" DbType="VarChar(150)" CanBeNull="true" />
+      <Column Name="CreatedOn" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="PostedOn" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="DeadlineToApply" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="Education" Type="System.String" DbType="VarChar(255)" CanBeNull="true" />
+      <Column Name="MinSalary" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="MaxSalary" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="Vacancies" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="CareerLevel" Type="System.String" DbType="VarChar(255)" CanBeNull="true" />
+      <Column Name="JobType" Type="System.String" DbType="VarChar(100)" CanBeNull="true" />
+      <Column Name="Currency" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="Categories" Type="System.String" DbType="VarChar(8000)" CanBeNull="true" />
+      <Column Name="CountryFlag" Type="System.String" DbType="VarChar(8000)" CanBeNull="true" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.SP_SIMILAR_JOBS" Method="SP_SIMILAR_JOBS">
+    <Parameter Name="SearchedEngineID" Parameter="searchedEngineID" Type="System.String" DbType="VarChar(250)" />
+    <ElementType Name="SP_SIMILAR_JOBSResult">
+      <Column Name="Title" Type="System.String" DbType="VarChar(255)" CanBeNull="true" />
+      <Column Name="SearchedEngineID" Type="System.String" DbType="VarChar(8)" CanBeNull="true" />
+      <Column Name="SlugUrl" Type="System.String" DbType="VarChar(250)" CanBeNull="true" />
+      <Column Name="Role" Type="System.String" DbType="VarChar(255)" CanBeNull="true" />
+      <Column Name="PostInUrdu" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="NewsPapers" Type="System.String" DbType="VarChar(150)" CanBeNull="true" />
+      <Column Name="CreatedOn" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="PostedOn" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="PostedBefore" Type="System.String" DbType="VarChar(1) NOT NULL" CanBeNull="false" />
+      <Column Name="DeadlineToApply" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="Education" Type="System.String" DbType="VarChar(255)" CanBeNull="true" />
+      <Column Name="MinSalary" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="MaxSalary" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="Vacancies" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="CareerLevel" Type="System.String" DbType="VarChar(255)" CanBeNull="true" />
+      <Column Name="JobType" Type="System.String" DbType="VarChar(100)" CanBeNull="true" />
+      <Column Name="Currency" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="Categories" Type="System.String" DbType="VarChar(1) NOT NULL" CanBeNull="false" />
+      <Column Name="CountryFlag" Type="System.String" DbType="VarChar(1) NOT NULL" CanBeNull="false" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.Sp_Jobs_Countries" Method="Sp_Jobs_Countries">
+    <ElementType Name="Sp_Jobs_CountriesResult">
+      <Column Name="name" Type="System.String" DbType="NVarChar(64) NOT NULL" CanBeNull="false" />
+      <Column Name="Slug" Type="System.String" DbType="NVarChar(72)" CanBeNull="true" />
+      <Column Name="ICON_IMAGE" Type="System.String" DbType="VarChar(150)" CanBeNull="true" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.SP_COUNTRYJOBSCOUNT" Method="SP_COUNTRYJOBSCOUNT">
+    <Parameter Name="Slug" Parameter="slug" Type="System.String" DbType="VarChar(250)" />
+    <ElementType Name="SP_COUNTRYJOBSCOUNTResult">
+      <Column Name="[_TotalJobs]" Member="_TotalJobs" Type="System.Int32" DbType="Int" CanBeNull="true" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.SP_SOURCEJOBSCOUNT" Method="SP_SOURCEJOBSCOUNT">
+    <Parameter Name="Slug" Parameter="slug" Type="System.String" DbType="VarChar(250)" />
+    <ElementType Name="SP_SOURCEJOBSCOUNTResult">
+      <Column Name="[_TotalJobs]" Member="_TotalJobs" Type="System.Int32" DbType="Int" CanBeNull="true" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.SP_CATEGORYJOBSCOUNT" Method="SP_CATEGORYJOBSCOUNT">
+    <Parameter Name="Slug" Parameter="slug" Type="System.String" DbType="VarChar(250)" />
+    <ElementType Name="SP_CATEGORYJOBSCOUNTResult">
+      <Column Name="[_TotalJobs]" Member="_TotalJobs" Type="System.Int32" DbType="Int" CanBeNull="true" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.SP_SEARCHED_JOB_DETAILS" Method="SP_SEARCHED_JOB_DETAILS">
+    <Parameter Name="slugUrl" Type="System.String" DbType="VarChar(500)" />
+    <Parameter Name="SearchedEngineID" Parameter="searchedEngineID" Type="System.String" DbType="VarChar(250)" />
+    <ElementType Name="SP_SEARCHED_JOB_DETAILSResult">
+      <Column Name="Title" Type="System.String" DbType="VarChar(255)" CanBeNull="true" />
+      <Column Name="SearchedEngineID" Type="System.String" DbType="VarChar(8)" CanBeNull="true" />
+      <Column Name="SlugUrl" Type="System.String" DbType="VarChar(250)" CanBeNull="true" />
+      <Column Name="Role" Type="System.String" DbType="VarChar(255)" CanBeNull="true" />
+      <Column Name="JobType" Type="System.String" DbType="VarChar(100)" CanBeNull="true" />
+      <Column Name="PostInUrdu" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="NewsPapers" Type="System.String" DbType="VarChar(150)" CanBeNull="true" />
+      <Column Name="CountryName" Type="System.String" DbType="VarChar(MAX)" CanBeNull="true" />
+      <Column Name="CreatedOn" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="PostedOn" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="DeadlineToApply" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="Education" Type="System.String" DbType="VarChar(255)" CanBeNull="true" />
+      <Column Name="MinSalary" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="MaxSalary" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="Education1" Type="System.String" DbType="VarChar(255)" CanBeNull="true" />
+      <Column Name="Description" Type="System.String" DbType="VarChar(MAX)" CanBeNull="true" />
+      <Column Name="Vacancies" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="CareerLevel" Type="System.String" DbType="VarChar(255)" CanBeNull="true" />
+      <Column Name="JobType1" Type="System.String" DbType="VarChar(100)" CanBeNull="true" />
+      <Column Name="Currency" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="ImageFiles" Type="System.Data.Linq.Binary" DbType="VarBinary(MAX)" CanBeNull="true" />
+      <Column Name="Experience" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="ImageUrl" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="Email" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="Contact_Number_1" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="Contact_Number_2" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="Categories" Type="System.String" DbType="VarChar(8000)" CanBeNull="true" />
+      <Column Name="Skills" Type="System.String" DbType="VarChar(8000)" CanBeNull="true" />
+      <Column Name="Responsibilities" Type="System.String" DbType="VarChar(8000)" CanBeNull="true" />
+      <Column Name="countries" Type="System.String" DbType="VarChar(8000)" CanBeNull="true" />
+      <Column Name="PhysicalAddress" Type="System.String" DbType="VarChar(MAX)" CanBeNull="true" />
+      <Column Name="RequiredLink" Type="System.String" DbType="VarChar(MAX)" CanBeNull="true" />
+      <Column Name="SourceTitle" Type="System.String" DbType="VarChar(150)" CanBeNull="true" />
+      <Column Name="SourceLink" Type="System.String" DbType="VarChar(150)" CanBeNull="true" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.CategoriesDetails" Method="CategoriesDetails">
+    <Parameter Name="Slug" Parameter="slug" Type="System.String" DbType="VarChar(250)" />
+    <ElementType Name="CategoriesDetailsResult">
+      <Column Name="CategoryId" Type="System.Int64" DbType="BigInt NOT NULL" CanBeNull="false" />
+      <Column Name="CategoryTitle" Type="System.String" DbType="VarChar(MAX)" CanBeNull="true" />
+      <Column Name="SlugUrl" Type="System.String" DbType="VarChar(MAX)" CanBeNull="true" />
+      <Column Name="DecriptionTag" Type="System.String" DbType="VarChar(MAX)" CanBeNull="true" />
+      <Column Name="KeyWords" Type="System.String" DbType="VarChar(MAX)" CanBeNull="true" />
+      <Column Name="PlanId" Type="System.Int64" DbType="BigInt" CanBeNull="true" />
+      <Column Name="Order_Index" Type="System.Int64" DbType="BigInt" CanBeNull="true" />
+      <Column Name="CreatedOn" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="FontAwsome" Type="System.String" DbType="VarChar(255)" CanBeNull="true" />
+      <Column Name="UrduTitle" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="LongDescription" Type="System.String" DbType="VarChar(MAX)" CanBeNull="true" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.CountriesDetails" Method="CountriesDetails">
+    <Parameter Name="Slug" Parameter="slug" Type="System.String" DbType="VarChar(250)" />
+    <ElementType Name="CountriesDetailsResult">
+      <Column Name="id" Type="System.String" DbType="NVarChar(2) NOT NULL" CanBeNull="false" />
+      <Column Name="name" Type="System.String" DbType="NVarChar(64) NOT NULL" CanBeNull="false" />
+      <Column Name="Slug" Type="System.String" DbType="NVarChar(64)" CanBeNull="true" />
+      <Column Name="NameUrdu" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="ICON_IMAGE" Type="System.String" DbType="VarChar(150)" CanBeNull="true" />
+      <Column Name="ShortDesc" Type="System.String" DbType="VarChar(MAX)" CanBeNull="true" />
+      <Column Name="LongDesc" Type="System.String" DbType="VarChar(MAX)" CanBeNull="true" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.sp_PostResourseDetails" Method="sp_PostResourseDetails">
+    <Parameter Name="Slug" Parameter="slug" Type="System.String" DbType="VarChar(250)" />
+    <ElementType Name="sp_PostResourseDetailsResult">
+      <Column Name="Id" Type="System.Int64" DbType="BigInt NOT NULL" CanBeNull="false" />
+      <Column Name="Title" Type="System.String" DbType="VarChar(150)" CanBeNull="true" />
+      <Column Name="SlugUrl" Type="System.String" DbType="VarChar(150)" CanBeNull="true" />
+      <Column Name="MetaDecriptionTag" Type="System.String" DbType="VarChar(MAX)" CanBeNull="true" />
+      <Column Name="KeyWords" Type="System.String" DbType="VarChar(MAX)" CanBeNull="true" />
+      <Column Name="Order_Index" Type="System.Int64" DbType="BigInt" CanBeNull="true" />
+      <Column Name="CreatedOn" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="BackGround" Type="System.String" DbType="VarChar(255)" CanBeNull="true" />
+      <Column Name="UrduTitle" Type="System.String" DbType="NVarChar(300)" CanBeNull="true" />
+      <Column Name="LongDesc" Type="System.String" DbType="VarChar(MAX)" CanBeNull="true" />
+    </ElementType>
+  </Function>
+</Database>
